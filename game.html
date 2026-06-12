@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviator Clone - Autoloop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="top-bar">
+  <div id="balanceBox">
+    <span id="balance">10.00€</span>
+  </div>
+</div>
+
+<div class="game-container">
+
+  <div class="sky">
+
+    <div id="historyBar"></div>
+
+    <canvas id="trailCanvas"></canvas>
+
+    <div id="floatingMultiplier">1.00x</div>
+
+    <div id="betTimer" class="hidden">
+      PROSSIMO ROUND TRA: <span id="timerSeconds">7.0</span>s
+    </div>
+
+    <div id="planeWrapper">
+      <img src="plane.png" id="plane" alt="Aereo">
+    </div>
+
+  </div>
+
+  <div class="timer-bar-container">
+    <div id="timerBar"></div>
+  </div>
+
+  <div class="controls">
+
+    <div class="bet-selector">
+      <button class="bet-btn" data-bet="1">1€</button>
+      <button class="bet-btn" data-bet="2">2€</button>
+      <button class="bet-btn" data-bet="5">5€</button>
+      <button class="bet-btn" data-bet="10">10€</button>
+    </div>
+
+    <div id="status">In attesa dell'avvio del sistema...</div>
+
+<div class="btn-group">
+  <button id="startBtn">SCOMMETTI (NEXT ROUND)</button>
+  <button id="cashoutBtn" disabled>CASH OUT</button>
+</div>
+
+<!-- ✅ BOTTONE LOGOUT NUOVO -->
+<button id="logoutBtn" class="logout-btn">LOGOUT</button>
+
+  </div>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aviator Clone - Autoloop | Accesso</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="auth-body">
+
+<div class="auth-container">
+  <div class="auth-box">
+    <h1 id="authTitle">Aviator</h1>
+
+    
+    <form id="authForm">
+      <div class="form-group">
+        <label for="username">Username</label>
+        <input type="text" id="username" placeholder="Inserisci username" required>
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Inserisci password" required>
+      </div>
+      
+      <div class="form-group" id="emailGroup" style="display: none;">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Inserisci email">
+      </div>
+      
+      <button type="submit" id="authSubmitBtn" class="auth-btn">ACCEDI</button>
+    </form>
+    
+    <div class="auth-toggle">
+      <p id="toggleText">Vuoi creare un nuovo account?</p>
+      <button id="toggleAuthBtn" class="toggle-btn">CREA ACCOUNT</button>
+    </div>
+    
+    <div id="errorMessage" class="error-message" style="display: none;"></div>
+  </div>
+</div>
+
+<script src="auth.js"></script>
+</body>
+</html>
